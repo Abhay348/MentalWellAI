@@ -1,0 +1,11 @@
+.env
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.db
+node_modules/
+dist/
+backend/ml/saved_models/*.joblib
+backend/ml/saved_models/*.png
+backend/ml/saved_models/metrics.json
